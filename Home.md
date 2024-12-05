@@ -19,3 +19,10 @@ RPG-gaem is a generic turn-based rpg, made by Skuli. The player's main quest is 
 **Flee chance:** _user_luck_ ----> example: 74 luck 74% chance
 
 **Enemy critical chance:** _5%_
+
+## Leveling up
+Every 5 levels the player's max HP and ATK increases
+
+**Player max HP:** _+ wave_
+
+**Player ATK:** _+ wave/5_
