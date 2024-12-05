@@ -1,4 +1,6 @@
 # Welcome to the RPG-gaem wiki!
+RPG-gaem is a generic turn-based rpg, made by Skuli. The player's main quest is to kill enemies they're facing. This game is still pre-release and was made for a school assignment, the future of this project is still unsure.
+
 ## Player stats
 **Player HP:** _80 -- 120_
 
@@ -16,4 +18,4 @@
 
 **Flee chance:** _user_luck_ ----> example: 74 luck 74% chance
 
-**Enemy critical chance:** 5%
+**Enemy critical chance:** _5%_
