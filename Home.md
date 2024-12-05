@@ -1,20 +1,19 @@
 # Welcome to the RPG-gaem wiki!
+## Player stats
+**Player HP:** _80 -- 120_
 
-## Chances
-**Critical hit chance:** user_luck / 5 ----> _____example: 80 luck 16% chance_____
-
-**Parry chance:** user_luck / 2 ----> _example: 60 luck 30% chance_
-
-**Flee chance:** user_luck ----> _example: 74 luck 74% chance_
-
-**Enemy critical chance:** 5%
+**Player ATK:** _8 -- 12_
 
 ## Enemy stats
-**Enemy HP:** (30 + 2*wave) -- (50 + 2*wave)
+**Enemy HP:** _(30 + 2*wave) -- (50 + 2*wave)_
 
-**Enemy ATK:** (2 + wave/4) -- (4 + wave/4)
+**Enemy ATK:** _(2 + wave/4) -- (4 + wave/4)_
 
-## Player stats
-**Player HP:** 80 -- 120
+## Chances
+**Critical hit chance:** _user_luck / 5_ ----> example: 80 luck 16% chance
 
-**Player ATK:** 8 -- 12
+**Parry chance:** _user_luck / 2_ ----> example: 60 luck 30% chance
+
+**Flee chance:** _user_luck_ ----> example: 74 luck 74% chance
+
+**Enemy critical chance:** 5%
