@@ -2,14 +2,14 @@
 RPG-gaem is a generic turn-based rpg, made by Skuli. The player's main quest is to kill enemies they're facing. This game is still pre-release and was made for a school assignment, the future of this project is still unsure.
 
 ## Player stats
-**Player HP:** _80 -- 120_
+**Player HP:** _80 -- 120_ (every 5 waves adds wave to max hp)
 
-**Player ATK:** _8 -- 12_
+**Player ATK:** _8 -- 12_ (every 5 waves adds wave / 5 to atk)
 
 ## Enemy stats
-**Enemy HP:** _(30 + 2*wave) -- (50 + 2*wave)_
+**Enemy HP:** _(30 + 2 * wave) -- (50 + 2 * wave)_
 
-**Enemy ATK:** _(2 + wave/4) -- (4 + wave/4)_
+**Enemy ATK:** _(2 + wave / 4) -- (4 + wave / 4)_
 
 ## Chances
 **Critical hit chance:** _user_luck / 5_ ----> example: 80 luck 16% chance
